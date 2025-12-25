@@ -1,5 +1,5 @@
-NAME = ex00
-SRCS = main.cpp ClapTrap.cpp
+NAME = ex01
+SRCS = main.cpp ClapTrap.cpp ScavTrap.cpp
 OBJS = $(SRCS:.cpp=.o)
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
