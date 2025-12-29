@@ -21,5 +21,4 @@ Brain& Brain::operator=(const Brain& other) {
 
 Brain::~Brain() {
     std::cout << "Brain default destructure called" << std::endl;
-
 }
