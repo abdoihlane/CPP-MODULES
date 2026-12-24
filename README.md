@@ -1,59 +1,46 @@
-# CPP MODULES
+# C++ Modules — from fundamentals to algorithms
 
-This repository contains a collection of C++ exercises and projects covering the core concepts taught in the CPP Modules series.
+My series of C++ exercises from the 1337 / 42 Common Core. Each exercise is a standalone C++98 program with its own Makefile; the progression moves from memory and object lifetime to inheritance, generic programming, containers and sorting.
 
-## Overview
+| Module | Engineering focus |
+| --- | --- |
+| [00](cpp00) | Classes, member functions, streams and a small phonebook |
+| [01](cpp01) | Dynamic allocation, references, pointers and object lifetime |
+| [02](cpp02) | Canonical form, operator overloading and fixed-point arithmetic |
+| [03](cpp03) | Inheritance and class hierarchy |
+| [04](cpp04) | Polymorphism, abstract interfaces and deep copies |
+| [05](cpp05) | Exceptions, forms and object creation |
+| [06](cpp06) | Casts and type conversions |
+| [07](cpp07) | Function and class templates |
+| [08](cpp08) | STL containers, iterators and generic algorithms |
+| [09](cpp09) | Bitcoin exchange parsing, RPN evaluation and merge-insertion sorting |
 
-The project is organized by module folders:
+## Build an exercise
 
-- cpp00: Basics of C++ and introductory exercises
-- cpp01: Memory allocation, references, and pointers
-- cpp02: Orthodox Canonical Form and fixed-point numbers
-- cpp03: Inheritance and polymorphism basics
-- cpp04: Abstract classes and subtype polymorphism
-- cpp05: Exceptions and forms
-- cpp06: Type casting and conversion
-- cpp07: Templates
-- cpp08: Templated containers and algorithms
+Requirements: a C++98-compatible compiler and GNU Make.
 
-## Project Structure
-
-Each exercise folder contains its own source files, header files, and a Makefile. To compile and run a specific exercise, navigate to its directory and run:
-
-```bash
+```sh
+cd cpp00/ex00
 make
-./<program_name>
+./megaphone "hello, world"
 ```
 
-## Requirements
+## Highlights to explore
 
-- A C++ compiler supporting C++98 (or later)
-- GNU Make
+```sh
+# Reverse Polish notation
+cd cpp09/ex01
+make
+./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"
+```
 
-## How to Use
+```sh
+# Merge-insertion sorting
+cd cpp09/ex02
+make
+./PmergeMe 9 3 7 1 4 2
+```
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/abdoihlane/CPP-MODULES.git
-   ```
-2. Enter the project folder:
-   ```bash
-   cd CPP-MODULES
-   ```
-3. Compile an exercise:
-   ```bash
-   cd cpp00/ex00
-   make
-   ```
-4. Run the executable:
-   ```bash
-   ./megaphone
-   ```
+Run these independently from the repository root. Each directory has its own executable and clean targets. The Bitcoin exchange exercise uses its supplied data/input format; consult the source before supplying a custom file.
 
-## Notes
-
-This repository is intended for learning and practicing C++ concepts through small, structured exercises.
-
-## Author
-
- abdoihlane
+**Author:** [Abderrahmane Habibi Ihlane](https://github.com/abdoihlane) · C++98 · STL · Algorithms
